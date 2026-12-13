@@ -1,0 +1,35 @@
+# Tomabechi Theorems Mnemonics (Goroawase)
+
+苫米地博士の定理の語呂合わせ
+
+定理のゲシュタルトを自然数に圧縮！（語呂であっさり覚える！）
+
+苫米地英人博士の定理1〜26を、番号と中身がいっしょに思い出せる語呂合わせにしました。
+1つの定理に、語呂・英語の一言・小さな図をつけています。
+
+| ファイル | 中身 |
+|---|---|
+| [goroawase_1-26.pdf](goroawase_1-26.pdf) | 語呂合わせ（A4・2頁） |
+| [images/page1.png](images/page1.png) | 定理1〜13 |
+| [images/page2.png](images/page2.png) | 定理14〜26 |
+| [goroawase_1-26.md](goroawase_1-26.md) | 語呂合わせの文字の版（表） |
+
+![定理1〜13](images/page1.png)
+![定理14〜26](images/page2.png)
+
+## 出典
+
+- 定理の番号・名前・式は、苫米地英人博士の論文と著書によります。論文は、まといのばのリンク集（https://dr-tomabechi-papers-links-by.matoinoba.com/ ）から、博士の公式サイトでお読みください。
+- 語呂・英語の一言・図・かたまりの覚え方は、まといのばが作りました。博士および関係機関の公式のものではありません。
+
+## ライセンス
+
+語呂・英語の一言・図・かたまりの覚え方（まといのばが作った部分）は、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) で公開しています。使うときは、出どころを次のように書いてください。
+
+> Tomabechi Theorems Mnemonics (Goroawase) © まといのば, CC BY 4.0 — https://github.com/matoinoba/tomabechi-theorems-mnemonics
+
+定理の番号・名前・式は苫米地英人博士の論文と著書によるもので、このライセンスの対象ではありません。
+
+## まといのば
+
+まといのば（matoinoba）
